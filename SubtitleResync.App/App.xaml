@@ -52,5 +52,22 @@
             <Setter Property="Foreground" Value="{StaticResource MutedBrush}" />
             <Setter Property="Background" Value="#F7F9FC" />
         </Style>
+
+        <Style TargetType="DataGridRow">
+            <Setter Property="Background" Value="{StaticResource CardBrush}" />
+            <Style.Triggers>
+                <DataTrigger Binding="{Binding IsMatch}" Value="True">
+                    <Setter Property="Background" Value="#FFF7D6" />
+                </DataTrigger>
+                <DataTrigger Binding="{Binding IsSelected}" Value="True">
+                    <Setter Property="Background" Value="#DDE7FF" />
+                    <Setter Property="Foreground" Value="{StaticResource InkBrush}" />
+                </DataTrigger>
+                <DataTrigger Binding="{Binding IsCurrentMatch}" Value="True">
+                    <Setter Property="Background" Value="#FFD978" />
+                    <Setter Property="Foreground" Value="#172033" />
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
     </Application.Resources>
 </Application>

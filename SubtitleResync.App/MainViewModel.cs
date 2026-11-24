@@ -12,6 +12,8 @@ public sealed partial class MainViewModel : ObservableObject
     private readonly IFileDialogService fileDialogService;
     private readonly SubtitleFileService subtitleFileService;
     private IReadOnlyList<SubtitleEntry> sourceEntries = Array.Empty<SubtitleEntry>();
+    private readonly List<SubtitleEntryViewModel> searchMatches = [];
+    private int currentMatchIndex = -1;
 
     public MainViewModel()
         : this(new WpfFileDialogService(), new SubtitleFileService())
@@ -52,6 +54,12 @@ public sealed partial class MainViewModel : ObservableObject
     [ObservableProperty]
     private string statusMessage = "Open an SRT file to begin.";
 
+    [ObservableProperty]
+    private string searchQuery = string.Empty;
+
+    [ObservableProperty]
+    private string searchSummary = string.Empty;
+
     [RelayCommand]
     private void OpenFile()
     {
@@ -71,6 +79,7 @@ public sealed partial class MainViewModel : ObservableObject
                 Entries.Add(new SubtitleEntryViewModel(entry, entry));
             }
 
+            RefreshSearch(resetCurrentMatch: true);
             StatusMessage = $"Loaded {Entries.Count} entries from {Path.GetFileName(path)}.";
         }
         catch (Exception exception)
@@ -162,6 +171,73 @@ public sealed partial class MainViewModel : ObservableObject
     partial void OnSelectedReferencePointChanged(ReferencePointViewModel? value)
     {
         RemoveReferencePointCommand.NotifyCanExecuteChanged();
+    }
+
+    [RelayCommand]
+    private void NextMatch()
+    {
+        MoveToMatch(1);
+    }
+
+    [RelayCommand]
+    private void PreviousMatch()
+    {
+        MoveToMatch(-1);
+    }
+
+    partial void OnSearchQueryChanged(string value)
+    {
+        RefreshSearch(resetCurrentMatch: true);
+    }
+
+    private void RefreshSearch(bool resetCurrentMatch)
+    {
+        searchMatches.Clear();
+        foreach (var entry in Entries)
+        {
+            entry.IsMatch = !string.IsNullOrWhiteSpace(SearchQuery) &&
+                            entry.Text.Contains(SearchQuery, StringComparison.OrdinalIgnoreCase);
+            entry.IsCurrentMatch = false;
+            if (entry.IsMatch)
+            {
+                searchMatches.Add(entry);
+            }
+        }
+
+        if (resetCurrentMatch)
+        {
+            currentMatchIndex = searchMatches.Count > 0 ? 0 : -1;
+        }
+
+        UpdateCurrentMatch();
+        SearchSummary = string.IsNullOrWhiteSpace(SearchQuery)
+            ? string.Empty
+            : searchMatches.Count == 0
+                ? "No matches"
+                : $"{currentMatchIndex + 1} of {searchMatches.Count}";
+    }
+
+    private void MoveToMatch(int direction)
+    {
+        if (searchMatches.Count == 0)
+        {
+            SearchSummary = string.IsNullOrWhiteSpace(SearchQuery) ? "Enter a search phrase" : "No matches";
+            return;
+        }
+
+        currentMatchIndex = (currentMatchIndex + direction + searchMatches.Count) % searchMatches.Count;
+        UpdateCurrentMatch();
+        SearchSummary = $"{currentMatchIndex + 1} of {searchMatches.Count}";
+    }
+
+    private void UpdateCurrentMatch()
+    {
+        for (var index = 0; index < searchMatches.Count; index++)
+        {
+            searchMatches[index].IsCurrentMatch = index == currentMatchIndex;
+        }
+
+        SelectedEntry = currentMatchIndex >= 0 ? searchMatches[currentMatchIndex] : null;
     }
 
     private IReadOnlyList<SubtitleEntry> ApplyShift()

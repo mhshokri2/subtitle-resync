@@ -27,6 +27,12 @@ public sealed partial class SubtitleEntryViewModel : ObservableObject
     [ObservableProperty]
     private string adjustedEnd = string.Empty;
 
+    [ObservableProperty]
+    private bool isMatch;
+
+    [ObservableProperty]
+    private bool isCurrentMatch;
+
     public SubtitleEntry Adjusted { get; private set; } = null!;
 
     public void Update(SubtitleEntry adjusted)
