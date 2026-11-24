@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Personal\\Programing\\SubtitleResync\\SubtitleResync.App\\SubtitleResync.App.csproj": {}
+    "d:\\Personal\\Programing\\SubtitleResync\\SubtitleResync.App\\SubtitleResync.App.csproj": {}
   },
   "projects": {
-    "D:\\Personal\\Programing\\SubtitleResync\\SubtitleResync.App\\SubtitleResync.App.csproj": {
+    "d:\\Personal\\Programing\\SubtitleResync\\SubtitleResync.App\\SubtitleResync.App.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Personal\\Programing\\SubtitleResync\\SubtitleResync.App\\SubtitleResync.App.csproj",
+        "projectUniqueName": "d:\\Personal\\Programing\\SubtitleResync\\SubtitleResync.App\\SubtitleResync.App.csproj",
         "projectName": "SubtitleResync.App",
-        "projectPath": "D:\\Personal\\Programing\\SubtitleResync\\SubtitleResync.App\\SubtitleResync.App.csproj",
+        "projectPath": "d:\\Personal\\Programing\\SubtitleResync\\SubtitleResync.App\\SubtitleResync.App.csproj",
         "packagesPath": "C:\\Users\\mh.shokri\\.nuget\\packages\\",
-        "outputPath": "D:\\Personal\\Programing\\SubtitleResync\\SubtitleResync.App\\obj\\",
+        "outputPath": "d:\\Personal\\Programing\\SubtitleResync\\SubtitleResync.App\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "9UeJf2biFC4=",
+  "dgSpecHash": "1c1cPcUqPUw=",
   "success": true,
-  "projectFilePath": "D:\\Personal\\Programing\\SubtitleResync\\SubtitleResync.App\\SubtitleResync.App.csproj",
+  "projectFilePath": "d:\\Personal\\Programing\\SubtitleResync\\SubtitleResync.App\\SubtitleResync.App.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\mh.shokri\\.nuget\\packages\\communitytoolkit.mvvm\\8.4.0\\communitytoolkit.mvvm.8.4.0.nupkg.sha512",
     "C:\\Users\\mh.shokri\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\9.0.0\\microsoft.extensions.dependencyinjection.9.0.0.nupkg.sha512",

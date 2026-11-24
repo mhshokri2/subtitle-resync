@@ -1,5 +1,6 @@
 using System.Windows;
 using System.Windows.Threading;
+using System.Text;
 using Serilog;
 
 namespace SubtitleResync.App;
@@ -8,6 +9,7 @@ public partial class App : Application
 {
     public App()
     {
+        Encoding.RegisterProvider(CodePagesEncodingProvider.Instance);
         Log.Logger = new LoggerConfiguration()
             .MinimumLevel.Information()
             .Enrich.FromLogContext()
