@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "SubtitleResync.Core/1.0.0": {
+        "runtime": {
+          "SubtitleResync.Core.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SubtitleResync.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

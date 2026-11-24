@@ -1,0 +1,11 @@
+D:\Personal\Programing\SubtitleResync\SubtitleResync.Core\bin\Debug\net8.0\SubtitleResync.Core.deps.json
+D:\Personal\Programing\SubtitleResync\SubtitleResync.Core\bin\Debug\net8.0\SubtitleResync.Core.dll
+D:\Personal\Programing\SubtitleResync\SubtitleResync.Core\bin\Debug\net8.0\SubtitleResync.Core.pdb
+D:\Personal\Programing\SubtitleResync\SubtitleResync.Core\obj\Debug\net8.0\SubtitleResync.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Personal\Programing\SubtitleResync\SubtitleResync.Core\obj\Debug\net8.0\SubtitleResync.Core.AssemblyInfoInputs.cache
+D:\Personal\Programing\SubtitleResync\SubtitleResync.Core\obj\Debug\net8.0\SubtitleResync.Core.AssemblyInfo.cs
+D:\Personal\Programing\SubtitleResync\SubtitleResync.Core\obj\Debug\net8.0\SubtitleResync.Core.csproj.CoreCompileInputs.cache
+D:\Personal\Programing\SubtitleResync\SubtitleResync.Core\obj\Debug\net8.0\SubtitleResync.Core.dll
+D:\Personal\Programing\SubtitleResync\SubtitleResync.Core\obj\Debug\net8.0\refint\SubtitleResync.Core.dll
+D:\Personal\Programing\SubtitleResync\SubtitleResync.Core\obj\Debug\net8.0\SubtitleResync.Core.pdb
+D:\Personal\Programing\SubtitleResync\SubtitleResync.Core\obj\Debug\net8.0\ref\SubtitleResync.Core.dll
