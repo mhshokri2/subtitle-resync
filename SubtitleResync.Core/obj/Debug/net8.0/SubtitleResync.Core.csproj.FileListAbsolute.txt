@@ -9,3 +9,4 @@ D:\Personal\Programing\SubtitleResync\SubtitleResync.Core\obj\Debug\net8.0\Subti
 D:\Personal\Programing\SubtitleResync\SubtitleResync.Core\obj\Debug\net8.0\refint\SubtitleResync.Core.dll
 D:\Personal\Programing\SubtitleResync\SubtitleResync.Core\obj\Debug\net8.0\SubtitleResync.Core.pdb
 D:\Personal\Programing\SubtitleResync\SubtitleResync.Core\obj\Debug\net8.0\ref\SubtitleResync.Core.dll
+D:\Personal\Programing\SubtitleResync\SubtitleResync.Core\obj\Debug\net8.0\SubtitleResync.Core.sourcelink.json

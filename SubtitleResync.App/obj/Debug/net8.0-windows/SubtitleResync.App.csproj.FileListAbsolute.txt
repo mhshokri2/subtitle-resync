@@ -33,3 +33,4 @@ D:\Personal\Programing\SubtitleResync\SubtitleResync.App\obj\Debug\net8.0-window
 D:\Personal\Programing\SubtitleResync\SubtitleResync.App\obj\Debug\net8.0-windows\SubtitleResync.App.genruntimeconfig.cache
 D:\Personal\Programing\SubtitleResync\SubtitleResync.App\obj\Debug\net8.0-windows\ref\SubtitleResync.App.dll
 D:\Personal\Programing\SubtitleResync\SubtitleResync.App\obj\Debug\net8.0-windows\App.baml
+D:\Personal\Programing\SubtitleResync\SubtitleResync.App\obj\Debug\net8.0-windows\SubtitleResync.App.sourcelink.json

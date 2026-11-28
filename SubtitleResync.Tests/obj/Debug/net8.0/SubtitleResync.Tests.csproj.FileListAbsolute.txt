@@ -100,3 +100,4 @@ D:\Personal\Programing\SubtitleResync\SubtitleResync.Tests\obj\Debug\net8.0\refi
 D:\Personal\Programing\SubtitleResync\SubtitleResync.Tests\obj\Debug\net8.0\SubtitleResync.Tests.pdb
 D:\Personal\Programing\SubtitleResync\SubtitleResync.Tests\obj\Debug\net8.0\SubtitleResync.Tests.genruntimeconfig.cache
 D:\Personal\Programing\SubtitleResync\SubtitleResync.Tests\obj\Debug\net8.0\ref\SubtitleResync.Tests.dll
+D:\Personal\Programing\SubtitleResync\SubtitleResync.Tests\obj\Debug\net8.0\SubtitleResync.Tests.sourcelink.json
