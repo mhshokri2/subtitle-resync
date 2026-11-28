@@ -11,19 +11,24 @@ public sealed partial class MainViewModel : ObservableObject
 {
     private readonly IFileDialogService fileDialogService;
     private readonly SubtitleFileService subtitleFileService;
+    private readonly IUserDialogService userDialogService;
     private IReadOnlyList<SubtitleEntry> sourceEntries = Array.Empty<SubtitleEntry>();
     private readonly List<SubtitleEntryViewModel> searchMatches = [];
     private int currentMatchIndex = -1;
 
     public MainViewModel()
-        : this(new WpfFileDialogService(), new SubtitleFileService())
+        : this(new WpfFileDialogService(), new SubtitleFileService(), new WpfUserDialogService())
     {
     }
 
-    internal MainViewModel(IFileDialogService fileDialogService, SubtitleFileService subtitleFileService)
+    internal MainViewModel(
+        IFileDialogService fileDialogService,
+        SubtitleFileService subtitleFileService,
+        IUserDialogService userDialogService)
     {
         this.fileDialogService = fileDialogService;
         this.subtitleFileService = subtitleFileService;
+        this.userDialogService = userDialogService;
     }
 
     public ObservableCollection<SubtitleEntryViewModel> Entries { get; } = [];
@@ -80,12 +85,13 @@ public sealed partial class MainViewModel : ObservableObject
             }
 
             RefreshSearch(resetCurrentMatch: true);
-            StatusMessage = $"Loaded {Entries.Count} entries from {Path.GetFileName(path)}.";
+            StatusMessage = $"Loaded {Entries.Count} entries from {Path.GetFileName(path)} ({subtitleFileService.LastDetectedEncoding}).";
         }
         catch (Exception exception)
         {
             Log.Error(exception, "Could not open subtitle file {Path}", path);
             StatusMessage = $"Could not open file: {exception.Message}";
+            userDialogService.ShowError("Open subtitle failed", $"The subtitle file could not be opened.\n\n{exception.Message}");
         }
     }
 
@@ -106,14 +112,15 @@ public sealed partial class MainViewModel : ObservableObject
 
         try
         {
-            subtitleFileService.Write(path, Entries.Select(entry => entry.Adjusted));
+            subtitleFileService.Write(path, Entries.Select(entry => entry.Adjusted), SelectedFilePath);
             SelectedFilePath = path;
-            StatusMessage = $"Saved {Entries.Count} entries to {Path.GetFileName(path)}.";
+            StatusMessage = $"Saved {Entries.Count} entries to {Path.GetFileName(path)}. Backup copies were created when an original existed.";
         }
         catch (Exception exception)
         {
             Log.Error(exception, "Could not save subtitle file {Path}", path);
             StatusMessage = $"Could not save file: {exception.Message}";
+            userDialogService.ShowError("Save subtitle failed", $"The adjusted subtitle could not be saved.\n\n{exception.Message}");
         }
     }
 

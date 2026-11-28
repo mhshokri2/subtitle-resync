@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SubtitleResync.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f851b180511ebc776088d1359222f1082355de87")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+12e4694154f3a0bed42dd65f37d64aff7defd5b2")]
 [assembly: System.Reflection.AssemblyProductAttribute("SubtitleResync.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SubtitleResync.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
