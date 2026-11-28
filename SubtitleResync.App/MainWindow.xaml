@@ -8,21 +8,6 @@
         MinWidth="900"
         Background="{StaticResource WindowBrush}"
         Icon="{StaticResource ApplicationIcon}">
-    <Window.Resources>
-        <DrawingImage x:Key="ApplicationIcon">
-            <DrawingImage.Drawing>
-                <DrawingGroup>
-                    <GeometryDrawing Brush="#2563EB">
-                        <GeometryDrawing.Geometry>
-                            <RectangleGeometry Rect="0,0,64,64" RadiusX="12" RadiusY="12" />
-                        </GeometryDrawing.Geometry>
-                    </GeometryDrawing>
-                    <GeometryDrawing Brush="#FFFFFF" Geometry="M13,17 L51,17 L51,23 L13,23 Z M13,29 L42,29 L42,35 L13,35 Z M13,41 L34,41 L34,47 L13,47 Z" />
-                    <GeometryDrawing Brush="#F59E0B" Geometry="M43,39 L53,39 L53,34 L59,42 L53,50 L53,45 L43,45 Z" />
-                </DrawingGroup>
-            </DrawingImage.Drawing>
-        </DrawingImage>
-    </Window.Resources>
     <Window.InputBindings>
         <KeyBinding Key="F3" Command="{Binding NextMatchCommand}" />
         <KeyBinding Key="F3" Modifiers="Shift" Command="{Binding PreviousMatchCommand}" />

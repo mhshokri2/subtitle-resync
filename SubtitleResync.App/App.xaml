@@ -2,6 +2,20 @@
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
     <Application.Resources>
+        <DrawingImage x:Key="ApplicationIcon">
+            <DrawingImage.Drawing>
+                <DrawingGroup>
+                    <GeometryDrawing Brush="#2563EB">
+                        <GeometryDrawing.Geometry>
+                            <RectangleGeometry Rect="0,0,64,64" RadiusX="12" RadiusY="12" />
+                        </GeometryDrawing.Geometry>
+                    </GeometryDrawing>
+                    <GeometryDrawing Brush="#FFFFFF" Geometry="M13,17 L51,17 L51,23 L13,23 Z M13,29 L42,29 L42,35 L13,35 Z M13,41 L34,41 L34,47 L13,47 Z" />
+                    <GeometryDrawing Brush="#F59E0B" Geometry="M43,39 L53,39 L53,34 L59,42 L53,50 L53,45 L43,45 Z" />
+                </DrawingGroup>
+            </DrawingImage.Drawing>
+        </DrawingImage>
+
         <SolidColorBrush x:Key="WindowBrush" Color="#F4F7FB" />
         <SolidColorBrush x:Key="CardBrush" Color="#FFFFFF" />
         <SolidColorBrush x:Key="InkBrush" Color="#172033" />
